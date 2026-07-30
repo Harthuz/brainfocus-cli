@@ -21,13 +21,13 @@ O script **não é adicionado ao PATH automaticamente**. Para que você consiga 
 2. Clique no botão **Variáveis de Ambiente...** (na parte inferior).
 3. Na seção "Variáveis de usuário", encontre a variável **Path** e clique em **Editar**.
 4. Clique em **Novo** e cole o caminho completo desta pasta. Exemplo:
-   `C:\Users\Nutis\Documents\Hernandes\BrainFocus`
+   `C:\caminho\para\BrainFocus`
 5. Clique em **OK** em todas as janelas para salvar.
 6. **Feche o seu terminal atual e abra um novo.**
 
-*(Se preferir via linha de comando no PowerShell, execute como Administrador):*
+*(Se preferir via linha de comando no PowerShell, execute dentro da pasta do projeto):*
 ```powershell
-$caminho = "C:\Users\Nutis\Documents\Hernandes\BrainFocus"
+$caminho = "C:\caminho\para\BrainFocus"
 $pathAtual = [Environment]::GetEnvironmentVariable('PATH', 'User')
 if ($pathAtual -notmatch [regex]::Escape($caminho)) {
     [Environment]::SetEnvironmentVariable('PATH', $pathAtual + ";" + $caminho, 'User')
