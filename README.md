@@ -3,6 +3,12 @@
 Um script leve, focado e 100% nativo em Python para tocar som ambiente (binaural) no fundo enquanto você trabalha ou estuda. 
 Ele baixa o áudio automaticamente na primeira vez, corta para 30 minutos (para economizar espaço) e o reproduz em loop infinito nativamente pelo Windows.
 
+## Demonstração
+
+| Estado: Tocando | Estado: Pausado |
+| :---: | :---: |
+| ![BrainFocus CLI - Tocando](assets/playing.png) | ![BrainFocus CLI - Pausado](assets/paused.png) |
+
 ## Pré-requisitos
 
 1. **Python 3** (Obrigatório)
